@@ -31,3 +31,12 @@ A positive gain, roughly +7 to +15 x 1e-3 in the leaderboard-like regime, concen
 ## Decision rule for the final selected entry
 Select arm A unless its primary estimate is negative with the 95% CI entirely below 0; then select arm B.
 The report states the result whatever it is.
+
+## Addendum A (2026-10-31, before any counted run was submitted)
+Budget: the API budget for this study is USD 100. Two changes, both fixed before any data:
+1. The per-run cost cap in `judge.json` (`max_usd`) is lowered from 30 to 10. The cap binds only if one run would
+   cost more than that; then the judge stops making requests and the remaining predictions fall back to pooling.
+2. Budget stop: the study ends early once the estimated cumulative cost of arm-A runs reaches USD 80, whatever the
+   results. Cost per run is estimated as (evaluation items in the run) x (cost per judged item measured in one local
+   live check with the real API) x 1.2, and checked against the provider's usage page after the first runs.
+Everything else is unchanged.
