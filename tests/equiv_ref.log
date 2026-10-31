@@ -1,0 +1,6 @@
+[nodup-ref] calibration from 3600 training items: a=0.854 c=0.039; judged dev pairs 78
+[nodup-ref] baseline EB ALC: nat 0.1885  ext 0.1471
+[nodup-ref] judged pairs 78 of 78; runs nat 200 ext 200
+[nodup-ref] C1 full default (M=4)              nat +19.7 [+17.8,+21.7]  ext  +9.8 [ +7.8,+12.0]
+[nodup-ref] C2 M=2                             nat +17.9 [+16.2,+19.7]  ext +11.3 [ +9.6,+13.1]
+[nodup-ref] C3 no offset/reliab, W=1, M=2      nat +20.5 [+18.2,+23.0]  ext  +7.4 [ +4.9, +9.9]

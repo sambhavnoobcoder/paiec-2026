@@ -1,0 +1,23 @@
+Error in sitecustomize; set PYTHONVERBOSE for traceback:
+ModuleNotFoundError: No module named 'wrapt'
+09:23:51 [  0.0 min] env {'torch': '2.13.0+cu130', 'transformers': '5.12.1', 'cuda': '13.0', 'gpu': 'NVIDIA RTX PRO 6000 Blackwell Server Edition', 'gpu_mem_gib': 95.0, 'triton': '3.7.1'}
+[transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
+
+09:29:10 [  5.3 min] loaded {'how': 'hf', 'seconds': 319, 'gpu_alloc_gib': 51.0}
+09:29:10 [  5.3 min] kernels {'torch_chunk_gated_delta_rule': 'torch reference', 'torch_recurrent_gated_delta_rule': 'torch reference', 'layer_kernel': 'fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule', 'fla_import': 'ok 0.5.2'}
+09:29:10 [  5.3 min] payload: 15270 jobs, 951 systems, 11599 items
+09:29:44 [  5.9 min] padding check {'max_abs_dp_batched_vs_single': 0.0033556787039030547, 'n': 16} speed {'prompts': 48, 'tokens': 13079, 'seconds': 24.37, 'prompts_per_s': 1.97}
+09:29:49 [  6.0 min] torch reference path {'seconds': 5.04, 'prompts_per_s': 9.53, 'max_abs_dp_vs_default': 0.03096523515055455}
+09:34:31 [ 10.7 min] cal V1: 3600/3600 scored in 281 s
+09:37:52 [ 14.0 min] r2 V1: 3600/3600 scored in 202 s
+09:40:23 [ 16.5 min] lock V1: 3000/3000 scored in 151 s
+09:43:29 [ 19.6 min] r1 V1: 3600/3600 scored in 186 s
+09:44:46 [ 20.9 min] dev V1: 1470/1470 scored in 77 s
+09:49:37 [ 25.8 min] r2 V1L: 3600/3600 scored in 291 s
+09:53:09 [ 29.3 min] lock V1L: 3000/3000 scored in 212 s
+09:57:21 [ 33.5 min] r1 V1L: 3600/3600 scored in 252 s
+Traceback (most recent call last):
+  File "/tmp/g2/code/g2_judge.py", line 218, in <module>
+    p = 1 / (1 + math.exp(-(a * x + c)))
+                 ^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: math range error

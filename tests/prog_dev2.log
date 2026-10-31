@@ -1,0 +1,5 @@
+[dev2-prog] params.json a=0.8535172037855554 c=0.03925832322975052
+[dev2-prog] nat: gain +13.9 [+10.9,+16.9] per 1000 ALC  per budget B0:+23.6 B1:+19.2 B3:+12.7 B7:+10.8 B15:+9.7 B31:+10.3  identical predictions 2533/72000  wall 84 s
+[dev2-prog] ext: gain  +7.6 [ +4.2,+11.1] per 1000 ALC  per budget B0:+34.5 B1:+2.8 B3:+0.7 B7:+7.4 B15:+6.5 B31:+7.1  identical predictions 2252/72000  wall 44 s
+[dev2-prog] requests 11445 (per run 114.5), mock-priced usd per run 2.91
+mock: requests 23453 items per request [(5, 5968), (15, 5750), (10, 3124), (0, 3010), (20, 2829), (30, 2565), (25, 207)] unknown items 0 headers {'t': 1793088887.8524358, 'n': 4, 'mode': 'replay', 'has_key': True, 'version': '2026-10-21', 'beta': 'server-side-fallback-2026-07-01', 'effort': 'medium', 'fallbacks': 'default', 'schema': True}

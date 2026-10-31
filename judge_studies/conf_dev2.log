@@ -1,0 +1,6 @@
+[dev2] calibration from 3600 training items: a=0.854 c=0.039; judged dev pairs 120
+[dev2] baseline EB ALC: nat 0.2001  ext 0.1526
+[dev2] judged pairs 120 of 120; runs nat 200 ext 200
+[dev2] C1 full default (M=4)              nat +15.6 [+13.8,+17.5]  ext  +8.5 [ +6.2,+11.0]
+[dev2] C2 M=2                             nat +12.9 [+11.3,+14.6]  ext  +9.4 [ +7.5,+11.5]
+[dev2] C3 no offset/reliab, W=1, M=2      nat +15.8 [+13.5,+18.2]  ext  +6.0 [ +3.2, +8.9]

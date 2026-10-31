@@ -1,0 +1,13 @@
+[r1clean] calibration from 3600 training items: a=0.854 c=0.039; judged dev pairs 120
+[r1clean] baseline EB ALC: nat 0.2096  ext 0.1616
+[r1clean] judged pairs 120 of 120; runs nat 200 ext 200
+[r1clean] full (C1)                          nat +27.9 [+25.8,+29.8]  ext +21.4 [+19.1,+23.8]
+[r1clean] no validator (offset off, r=1)     nat +30.2 [+27.5,+32.7]  ext +17.0 [+13.9,+20.3]
+[r1clean] offset off only (SIG=1e-3)         nat +30.3 [+28.1,+32.4]  ext +20.5 [+18.0,+23.3]
+[r1clean] reliability off only (R0=1)        nat +28.7 [+26.3,+30.8]  ext +20.5 [+17.9,+23.3]
+[r1clean] pair judge only (W=0)              nat +11.0 [ +9.6,+12.4]  ext  +9.7 [ +7.8,+11.6]
+[r1clean] item term W=1.0                    nat +32.0 [+29.6,+34.3]  ext +23.6 [+21.1,+26.3]
+[r1clean] M=2                                nat +24.1 [+22.2,+25.9]  ext +20.8 [+18.9,+22.9]
+[r1clean] M=8                                nat +30.0 [+27.8,+32.1]  ext +21.3 [+18.8,+24.0]
+[r1clean] uncalibrated (a=1, c=0)            nat +29.6 [+27.3,+31.7]  ext +22.5 [+20.1,+25.1]
+[r1clean] C3 (no validator, W=1, M=2)        nat +31.7 [+29.0,+34.0]  ext +22.2 [+19.5,+25.0]

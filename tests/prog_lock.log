@@ -1,0 +1,4 @@
+[lock-prog] params.json a=0.8535172037855554 c=0.03925832322975052
+[lock-prog] nat: gain +19.1 [+17.6,+20.6] per 1000 ALC  per budget B0:+46.1 B1:+23.3 B3:+20.8 B7:+12.5 B15:+10.9 B31:+10.0  identical predictions 2400/72000  wall 34 s
+[lock-prog] ext: gain +12.8 [+11.3,+14.3] per 1000 ALC  per budget B0:+68.0 B1:+10.5 B3:+6.6 B7:+6.1 B15:+4.6 B31:+4.0  identical predictions 2061/72000  wall 34 s
+[lock-prog] requests 12008 (per run 120.1), mock-priced usd per run 3.20

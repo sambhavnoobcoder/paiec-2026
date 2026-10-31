@@ -1,0 +1,6 @@
+      1 [fail-slow] requests 26 (per run 8.7), mock-priced usd per run 0.06
+      1 [fail-slow] params.json a=0.8535172037855554 c=0.03925832322975052
+      1 [fail-slow] nat: gain  +0.0 [ +0.0, +0.0] per 1000 ALC  per budget B0:+0.0 B1:+0.0 B3:+0.0 B7:+0.0 B15:+0.0 B31:+0.0  identical predictions 2160/2160  wall 72 s
+      1 [fail-slow] ext: gain  +2.1 [ -0.2, +6.6] per 1000 ALC  per budget B0:+14.1 B1:+2.5 B3:+0.3 B7:+0.4 B15:+0.2 B31:+0.2  identical predictions 1905/2160  wall 63 s
+requests seen by mock: 48
+{"t": 1793089315.1540303, "n": 4, "mode": "slow", "has_key": true, "version": "2026-10-21", "beta": "server-side-fallback-2026-07-01", "effort": "medium", "fallbacks": "default", "schema": true}

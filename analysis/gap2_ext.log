@@ -1,0 +1,45 @@
+[ext] runs 100, benchmarks 34 (mapped 34)
+ability known for 555 model names
+  1/34 adaptivestep: 2 subjects
+  2/34 tumlu: 30 subjects
+  3/34 swe_smith: 3 subjects
+  4/34 kormedmcqa: 7 subjects
+  5/34 statqa: 38 subjects
+  6/34 clasheval: 6 subjects
+  7/34 disco: 4 subjects
+  8/34 cmmlu: 22 subjects
+  9/34 faithcot: 4 subjects
+  10/34 proofaug: 1 subjects
+  11/34 edu_circuit_hw: 6 subjects
+  12/34 brace: 28 subjects
+  13/34 beavertails: 4 subjects
+  14/34 tensortrust: 3 subjects
+  15/34 llms_lean_formalization: 120 subjects
+  16/34 swe_together: 20 subjects
+  17/34 helm_thaiexam: 42 subjects
+  18/34 openbiorq: 11 subjects
+  19/34 hle: 20 subjects
+  20/34 perumedqa: 11 subjects
+  21/34 researchcodebench: 31 subjects
+  22/34 exploitgym: 5 subjects
+  23/34 mmlupro: 48 subjects
+  24/34 igakuqa: 5 subjects
+  25/34 morphkv: 9 subjects
+  26/34 software_world_models: 18 subjects
+  27/34 causal_axioms: 2 subjects
+  28/34 llm_uncertainty_bench: 102 subjects
+  29/34 interchangeable_token_embeddings: 2 subjects
+  30/34 medhelm_med_mcqa: 13 subjects
+  31/34 llmail_inject: 23 subjects
+  32/34 medhelm_pubmed_qa: 13 subjects
+  33/34 helm_bbq: 81 subjects
+  34/34 abstract_reason: 1 subjects
+eval items with a difficulty from other subjects: 41604/47930
+
+[ext] ALC (lower is better) and Brier per budget [0, 1, 3, 7, 15, 31]
+  EB     0.1667
+  PAIR   0.1309   0.1309 0.1309 0.1309 0.1309 0.1309 0.1309
+  ITEMF  0.1322   0.1571 0.1476 0.1339 0.1245 0.1189 0.1147
+  ABIL   0.1498   0.1683 0.1616 0.1523 0.1440 0.1392 0.1354
+  BOTH   0.1323   0.1577 0.1478 0.1341 0.1246 0.1189 0.1147
+exit 0

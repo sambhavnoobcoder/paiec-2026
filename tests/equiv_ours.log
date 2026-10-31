@@ -1,0 +1,4 @@
+[nodup-ours] params.json a=0.8535172037855554 c=0.03925832322975052
+[nodup-ours] nat: gain +19.7 [+17.8,+21.7] per 1000 ALC  per budget B0:+36.2 B1:+27.0 B3:+17.8 B7:+15.3 B15:+13.5 B31:+13.5  identical predictions 0/144000  wall 95 s
+[nodup-ours] ext: gain  +9.8 [ +7.8,+12.0] per 1000 ALC  per budget B0:+35.6 B1:+6.7 B3:+6.8 B7:+7.2 B15:+7.0 B31:+7.0  identical predictions 0/144000  wall 56 s
+[nodup-ours] requests 0 (per run 0.0), mock-priced usd per run 0.00

@@ -1,0 +1,6 @@
+[lock] calibration from 3600 training items: a=0.854 c=0.039; judged dev pairs 98
+[lock] baseline EB ALC: nat 0.1887  ext 0.1423
+[lock] judged pairs 98 of 100; runs nat 200 ext 200
+[lock] C1 full default (M=4)              nat +19.9 [+18.7,+20.9]  ext +15.1 [+14.1,+16.1]
+[lock] C2 M=2                             nat +17.4 [+16.3,+18.3]  ext +15.3 [+14.5,+16.1]
+[lock] C3 no offset/reliab, W=1, M=2      nat +23.9 [+22.3,+25.2]  ext +17.1 [+16.0,+18.3]

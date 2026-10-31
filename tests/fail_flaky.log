@@ -1,0 +1,7 @@
+    211 [judge] request failed: transient HTTP 500
+      1 [fail-flaky] requests 211 (per run 70.3), mock-priced usd per run 1.37
+      1 [fail-flaky] params.json a=0.8535172037855554 c=0.03925832322975052
+      1 [fail-flaky] nat: gain +18.3 [+11.1,+27.2] per 1000 ALC  per budget B0:+34.7 B1:+41.9 B3:+14.3 B7:+8.0 B15:+6.5 B31:+6.5  identical predictions 98/2160  wall 175 s
+      1 [fail-flaky] ext: gain  -7.6 [-21.2,+10.6] per 1000 ALC  per budget B0:+4.2 B1:-22.8 B3:-18.3 B7:+0.7 B15:+0.0 B31:+0.0  identical predictions 110/2160  wall 134 s
+requests seen by mock: 422
+{"t": 1793089003.5130506, "n": 4, "mode": "flaky", "has_key": true, "version": "2026-10-21", "beta": "server-side-fallback-2026-07-01", "effort": "medium", "fallbacks": "default", "schema": true}

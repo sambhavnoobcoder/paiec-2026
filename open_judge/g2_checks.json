@@ -1,0 +1,50 @@
+{
+ "env": {
+  "torch": "2.13.0+cu130",
+  "transformers": "5.12.1",
+  "cuda": "13.0",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "gpu_mem_gib": 95.0,
+  "triton": "3.7.1"
+ },
+ "load": {
+  "how": "hf",
+  "seconds": 319,
+  "gpu_alloc_gib": 51.0
+ },
+ "kernels": {
+  "torch_chunk_gated_delta_rule": "torch reference",
+  "torch_recurrent_gated_delta_rule": "torch reference",
+  "layer_kernel": "fla.ops.gated_delta_rule.chunk.chunk_gated_delta_rule",
+  "fla_import": "ok 0.5.2"
+ },
+ "yes_no_ids": [
+  5,
+  5
+ ],
+ "padding": {
+  "max_abs_dp_batched_vs_single": 0.0033556787039030547,
+  "n": 16
+ },
+ "speed_default": {
+  "prompts": 48,
+  "tokens": 13079,
+  "seconds": 24.37,
+  "prompts_per_s": 1.97
+ },
+ "torch_reference": {
+  "seconds": 5.04,
+  "prompts_per_s": 9.53,
+  "max_abs_dp_vs_default": 0.03096523515055455
+ },
+ "done": [
+  "cal/V1",
+  "r2/V1",
+  "lock/V1",
+  "r1/V1",
+  "dev/V1",
+  "r2/V1L",
+  "lock/V1L",
+  "r1/V1L"
+ ]
+}
