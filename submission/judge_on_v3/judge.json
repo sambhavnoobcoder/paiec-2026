@@ -1,0 +1,10 @@
+{
+ "model": "claude-opus-5-5",
+ "effort": "medium",
+ "batch": 30,
+ "first": 4,
+ "call_wait": 35.0,
+ "max_calls": 600,
+ "max_usd": 10.0,
+ "global_s": 23400.0
+}
