@@ -78,3 +78,17 @@ included. The cost estimate per run is now (evaluation items) x 0.0075 USD (from
 The v3 file is `submission/judge_on_v3/model.py` (SHA-256 b785037d35090eda8542e2026678796b5f84b9d193cf47af68237701d87de416),
 committed with this addendum; `judge.json` there differs from arm A only in `call_wait` (35) and `max_usd` (10, Addendum A).
 The emulator and live-check scripts are in `tests/` (`test_hosted.py`, `hosted_worker.py`, `live_hosted.py`).
+
+## Addendum C (2026-11-01, the study is stopped)
+The study stopped on 2026-10-31 at 18:12 UTC. At that time, six A3 runs and four B runs had finished. Two more B runs
+stalled in the platform queue: 1023848 timed out after 90 min, and 1024038 was still preparing when the runner
+stopped. As pre-registered for failed runs, both are reported and excluded from the estimates.
+
+**Reason: cost.** The real API bill was about twice the per-run estimate of Addendum B: about $7 per A3 run instead
+of about $4.4. The shared API budget was low. We decided to stop after we had seen the interim estimate. This was
+not a stop for efficacy under a rule declared in advance, and we report it as such. The decision rule of the original
+protocol and Addendum B applies, unchanged, to the data collected before the stop.
+
+**Runner corrections before the stop.** (1) The balance between arms and the per-arm limit now count finished runs
+only, as Addendum B states. The first runner version also counted the timed-out run. (2) The runner can resume a
+submission that is already in flight. Neither change affects which runs count or how they are analysed.

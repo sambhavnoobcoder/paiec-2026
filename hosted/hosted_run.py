@@ -1,7 +1,10 @@
 """Pre-registered hosted confirmation (with Addendum A budget stop) (judge_studies/HOSTED_PREREG.md): alternate arm A (judge on) and arm B
 (judge off) on Codabench, one at a time; wait for each score; archive per-pair tables; log to runs.jsonl.
   python hosted_run.py <zip_A> <zip_B> <max_per_arm> <usd_per_item> [budget=80] [label_A=A]
-Addendum B: the judge arm is labelled A3 (v3 scheduler); the budget stop counts every judge-arm run (A and A3)."""
+Addendum B: the judge arm is labelled A3 (v3 scheduler); the budget stop counts every judge-arm run (A and A3).
+Balance and the per-arm limit count finished runs only (failed or timed-out runs are excluded from the estimates).
+RESUME=<arm>:<id> picks up a submission that is already in flight instead of submitting a new one."""
+import os
 import datetime, json, re, subprocess, sys, time
 from pathlib import Path
 
@@ -24,7 +27,9 @@ def spent():
     return sum(json.loads(l).get("est_usd", 0.0) for l in LOG.read_text().splitlines())
 
 def done(arm):
-    return sum(1 for l in LOG.read_text().splitlines() if json.loads(l)["arm"] == arm) if LOG.exists() else 0
+    if not LOG.exists():
+        return 0
+    return sum(1 for l in LOG.read_text().splitlines() if json.loads(l)["arm"] == arm and json.loads(l)["status"] == "Finished")
 
 def submit(zp):
     out = subprocess.run([PY, "submit_api.py", zp], cwd=BASE, capture_output=True, text=True, timeout=600).stdout
@@ -54,7 +59,11 @@ while True:
     if a >= NMAX and b >= NMAX:
         print("stop: run limit"); break
     arm = LA if a <= b else "B"
-    sid = submit(ZA if arm == LA else ZB)
+    resume = os.environ.pop("RESUME", "")
+    if resume:
+        arm, sid = resume.split(":")
+    else:
+        sid = submit(ZA if arm == LA else ZB)
     st, alc = wait(sid)
     subprocess.run([PY, "/root/paiec/fetch_details.py", sid], capture_output=True, timeout=300)
     est = 0.0
