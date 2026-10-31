@@ -1,7 +1,7 @@
-# Judgment Before Labels: PAIEC 2026 code
+# Labels Audit the Judge: PAIEC 2026 code
 
 Code, pre-registration and logs for the PAIEC (NeurIPS 2026 Competition Track) technical report
-"Judgment Before Labels: A Pre-Registered Study of Frontier LLM Judges for Few-Label AI Performance Prediction".
+"Labels Audit the Judge: Self-Correcting Fusion of LLM Judgment and Cross-Pair Empirical Bayes for Few-Label AI Performance Prediction".
 
 | Folder | What it holds |
 |---|---|
